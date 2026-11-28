@@ -1,6 +1,6 @@
 ## Title
 
-T<sub>cc</sub><sup>+</sup> decays: Differential spectra and two-body final states
+$T_{cc}^+$ decays: Differential spectra and two-body final states
 
 ## Authors
 
